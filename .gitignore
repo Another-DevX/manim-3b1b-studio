@@ -1,0 +1,20 @@
+# Entornos y cachés Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Renders pesados y artefactos generados (reproducibles desde src/)
+media/
+audio/
+output/
+qa_frames/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# macOS / editores
+.DS_Store
+.vscode/
+.idea/

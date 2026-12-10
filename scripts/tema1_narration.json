@@ -1,0 +1,147 @@
+[
+  {
+    "id": "s1_01",
+    "scene": "Escena1_Choque",
+    "text": "Durante más de un siglo, la física fundamental ha descansado sobre dos pilares extraordinarios, construidos con lenguajes matemáticos profundamente distintos."
+  },
+  {
+    "id": "s1_02",
+    "scene": "Escena1_Choque",
+    "text": "Por un lado, la relatividad general describe la gravedad no como una fuerza sobre un escenario fijo, sino como la curvatura dinámica del propio espacio-tiempo: el tensor métrico responde directamente al tensor de energía y momento."
+  },
+  {
+    "id": "s1_03",
+    "scene": "Escena1_Choque",
+    "text": "Por otro lado, la mecánica cuántica y la teoría cuántica de campos asumen un fondo causal rígido. Sobre ese escenario fijo, los operadores evolucionan y los sistemas existen en superposición coherente de estados."
+  },
+  {
+    "id": "s1_04",
+    "scene": "Escena1_Choque",
+    "text": "El conflicto aparece de inmediato: si una masa está en superposición cuántica de dos posiciones, ¿qué geometría debe tener el espacio-tiempo? Si la métrica misma entra en superposición, desaparece el reloj externo y la estructura causal fija que la teoría cuántica necesita para definirse."
+  },
+  {
+    "id": "s2a_01",
+    "scene": "Escena2A_QFTCurvo3D",
+    "text": "Antes de intentar cuantizar la gravedad, existe un paso intermedio completamente riguroso y bien establecido: la teoría cuántica de campos en espacios-tiempo curvos. Aquí mantenemos la métrica del espacio-tiempo como un fondo clásico fijo y cuantizamos únicamente los campos de materia, como un campo escalar cuántico."
+  },
+  {
+    "id": "s2a_02",
+    "scene": "Escena2A_QFTCurvo3D",
+    "text": "Su dinámica obedece la ecuación de Klein-Gordon covariante, construida con el operador de ondas de la geometría curva y su acoplamiento a la curvatura escalar."
+  },
+  {
+    "id": "s2b_01",
+    "scene": "Escena2B_Bogoliubov",
+    "text": "En el espacio plano de Minkowski, la simetría de Poincaré garantiza una descomposición única en frecuencias positivas y negativas, lo que define sin ambigüedad el estado de vacío y la noción de partícula."
+  },
+  {
+    "id": "s2b_02",
+    "scene": "Escena2B_Bogoliubov",
+    "text": "Pero en un espacio-tiempo curvo genérico, por ejemplo en un universo en expansión, no existe una simetría temporal global. Dos familias distintas de modos ortonormales se relacionan mediante una transformación de Bogoliubov."
+  },
+  {
+    "id": "s2b_03",
+    "scene": "Escena2B_Bogoliubov",
+    "text": "Si los coeficientes beta no se anulan, el vacío de un observador contiene partículas para otro. La lección es profunda: los campos cuánticos son fundamentales; las partículas, en cambio, son una noción dependiente de la geometría."
+  },
+  {
+    "id": "s3_01",
+    "scene": "Escena3_Semiclasica",
+    "text": "El siguiente intento natural es la gravedad semiclásica: dejar la geometría completamente clásica a la izquierda, y acoplarla al valor esperado renormalizado del tensor de energía y momento cuántico a la derecha."
+  },
+  {
+    "id": "s3_02",
+    "scene": "Escena3_Semiclasica",
+    "text": "Incluso a nivel matemático, definir este valor esperado requiere procedimientos sutiles de renormalización en espacio curvo, que introducen inevitablemente contratérminos cuadráticos en la curvatura."
+  },
+  {
+    "id": "s3_03",
+    "scene": "Escena3_Semiclasica",
+    "text": "Pero el límite más revelador es físico. Imagina una masa preparada en superposición de estar a la izquierda o a la derecha, y una partícula de prueba situada frente a ella."
+  },
+  {
+    "id": "s3_04",
+    "scene": "Escena3_Semiclasica",
+    "text": "La gravedad semiclásica acopla la métrica al promedio cuántico: la fuerza apunta hacia el punto medio vacío entre ambas posiciones. Sin embargo, al medir dónde está la masa, el campo gravitacional real apunta nítidamente hacia la posición observada. La gravedad semiclásica es una excelente aproximación de campo medio, pero no puede ser la teoría fundamental."
+  },
+  {
+    "id": "s4_01",
+    "scene": "Escena4_Graviton",
+    "text": "Entonces debemos cuantizar el campo gravitacional mismo. El camino estándar de la física de partículas consiste en expandir la métrica alrededor del espacio plano de Minkowski como una pequeña perturbación métrica, escalada por la constante kappa."
+  },
+  {
+    "id": "s4_02",
+    "scene": "Escena4_Graviton",
+    "text": "Al linealizar la acción de Einstein-Hilbert y fijar la condición armónica, surge una ecuación de ondas para la perturbación. Al cuantizar estos modos aparece el gravitón: una partícula sin masa, de espín dos, con exactamente dos polarizaciones físicas transversales, llamadas más y cruz."
+  },
+  {
+    "id": "s4_03",
+    "scene": "Escena4_Graviton",
+    "text": "Sin embargo, al incluir interacciones a órdenes superiores en teoría de perturbaciones, surge una obstrucción matemática decisiva. A diferencia del electromagnetismo, donde el acoplamiento es adimensional, en gravedad la constante kappa tiene dimensión de inversa de energía; el acoplamiento efectivo crece como la energía dividida entre la masa de Planck."
+  },
+  {
+    "id": "s4_04",
+    "scene": "Escena4_Graviton",
+    "text": "Por análisis dimensional, cada bucle adicional en un diagrama de Feynman multiplica las divergencias ultravioletas por nuevas potencias de la energía. Para absorberlas se necesitan infinitos contratérminos de curvatura cada vez más altos: curvatura al cuadrado, curvatura al cubo, y así indefinidamente. La relatividad general es perturbativamente no renormalizable."
+  },
+  {
+    "id": "s5_01",
+    "scene": "Escena5_EFT",
+    "text": "Durante décadas, la no-renormalizabilidad se interpretó como un fracaso total. Hoy sabemos que esa conclusión era precipitada. Desde la perspectiva de la teoría efectiva de campos, la relatividad general cuántica es perfectamente predictiva a energías muy por debajo de la escala de Planck."
+  },
+  {
+    "id": "s5_02",
+    "scene": "Escena5_EFT",
+    "text": "Podemos escribir la acción efectiva como una expansión ordenada en potencias de la curvatura. Los términos desconocidos de alta energía quedan suprimidos por factores diminutos de la energía sobre la masa de Planck elevados a potencias crecientes."
+  },
+  {
+    "id": "s5_03",
+    "scene": "Escena5_EFT",
+    "text": "Mientras tanto, los efectos cuánticos de largo alcance provienen de bucles de gravitones sin masa que generan términos no analíticos, independientes de la física desconocida del ultravioleta."
+  },
+  {
+    "id": "s5_04",
+    "scene": "Escena5_EFT",
+    "text": "Gracias a ello, es posible calcular correcciones cuánticas universales y finitas al potencial gravitacional newtoniano: una corrección relativa proporcional al cuadrado de la longitud de Planck sobre la distancia al cuadrado, que añade un término cuántico que decae como el inverso del cubo de la distancia. No necesitamos la teoría final a escala de Planck para hacer gravedad cuántica rigurosa a bajas energías."
+  },
+  {
+    "id": "s6_01",
+    "scene": "Escena6_MapaUV",
+    "text": "Pero cuando la energía se acerca a la escala de Planck, la expansión efectiva colapsa y debemos preguntar cuál es la verdadera estructura microscópica del espacio-tiempo. Aquí entramos en el terreno de las propuestas en investigación, que difieren en sus principios más profundos."
+  },
+  {
+    "id": "s6_02",
+    "scene": "Escena6_MapaUV",
+    "text": "La teoría de cuerdas reemplaza partículas puntuales por objetos extendidos unidimensionales; suaviza las interacciones en el ultravioleta, exige dimensiones adicionales y supersimetría para su consistencia perturbativa, y da lugar a dualidades holográficas, aunque parte originalmente de un fondo geométrico."
+  },
+  {
+    "id": "s6_03",
+    "scene": "Escena6_MapaUV",
+    "text": "La gravedad cuántica de bucles adopta la filosofía opuesta: independencia de fondo estricta. Reformula la relatividad general en variables de Ashtekar y cuantiza directamente el área y el volumen mediante redes de espín, produciendo una geometría discreta."
+  },
+  {
+    "id": "s6_04",
+    "scene": "Escena6_MapaUV",
+    "text": "La seguridad asintótica propone que la gravedad sí es renormalizable, pero de forma no perturbativa, al fluir hacia un punto fijo ultravioleta bajo el grupo de renormalización."
+  },
+  {
+    "id": "s6_05",
+    "scene": "Escena6_MapaUV",
+    "text": "Y los enfoques emergentes —holografía, termodinámica del espacio-tiempo y entrelazamiento cuántico— sugieren que la métrica misma no es fundamental, sino una descripción colectiva de grados de libertad cuánticos subyacentes."
+  },
+  {
+    "id": "s7_01",
+    "scene": "Escena7_FronteraCierre",
+    "text": "Ninguna de estas propuestas cuenta aún con confirmación experimental directa, porque la escala de Planck está quince órdenes de magnitud por encima de nuestros aceleradores. Además persisten problemas conceptuales profundos: el problema del tiempo, la construcción de observables invariantes bajo difeomorfismos y el límite clásico."
+  },
+  {
+    "id": "s7_02",
+    "scene": "Escena7_FronteraCierre",
+    "text": "Sin embargo, la frontera experimental comienza a abrirse en dos frentes: los experimentos de interferometría en laboratorio para detectar si la gravedad puede entrelazar dos masas mesoscópicas en superposición, y las huellas primordiales en la polarización del fondo cósmico de microondas."
+  },
+  {
+    "id": "s7_03",
+    "scene": "Escena7_FronteraCierre",
+    "text": "Comprender cómo dialogan la curvatura y el cuanto es el puente hacia una pregunta aún más audaz: ¿es el espacio-tiempo el escenario último de la realidad, o algo que emerge de leyes más profundas? En los próximos capítulos exploraremos esa idea desde la holografía, la termodinámica y el entrelazamiento cuántico."
+  }
+]
